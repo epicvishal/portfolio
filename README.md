@@ -10,9 +10,17 @@ The site is drawn as a metro map: each project is a station and each area of wor
 - **Data:** Business Insights 360, Goodcabs analysis, coffee shop sales
 - **Python games:** Snake, Alien Invasion
 
+## Resume
+
+[Download Vishal Kumar's resume (PDF)](Vishal_Kumar_AI_Engineer_Resume.pdf). The site links to it from the nav, the hero and the contact section.
+
 ## Tech
 
 A single static page (`index.html`) with plain HTML, CSS and JavaScript, no build step. Fonts load from Google Fonts. It has a light/dark theme switch, an animated route map in SVG, and a filterable skills board.
+
+## Designer agent
+
+`.claude/agents/portfolio-designer.md` is a Claude Code agent that knows this site's design system and structure. Run Claude Code in this folder and ask it to use the portfolio-designer agent for any design or content change.
 
 ## Run locally
 
