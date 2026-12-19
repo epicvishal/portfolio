@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vishal Kumar · Applied AI / LLM Engineer</title>
+<meta name="description" content="Vishal Kumar, applied AI and LLM engineer at Opkey: LLM agents, RAG chatbots and Oracle and Workday release-intelligence tools.">
+<meta property="og:title" content="Vishal Kumar · Applied AI / LLM Engineer">
+<meta property="og:description" content="LLM agents, RAG chatbots and release-intelligence tools for Oracle Fusion and Workday.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+/*
+VOICE: direct and practical, like good wayfinding: where things are, how to get there.
+IDEA: a metro network map; every project is a station, every area of work a coloured line.
+PICTURE: a hand-drawn SVG route map of the 8 real repos on 4 lines that draws itself on load.
+COLOUR + TYPE: grey-white paper, near-black ink, signal red dominant, violet/yellow/green line colours; Big Shoulders Display + DM Sans + IBM Plex Mono.
+LAYOUT: signage nav, giant name over a full-width route map, line-by-line station list, departures-board skills, red "next stop" contact band.
+*/
+:root{color-scheme:light dark;
+--paper:light-dark(#f2f2ef,#111215);--card:light-dark(#ffffff,#1a1b20);--ink:light-dark(#131418,#f1f0eb);--mute:light-dark(#55575f,#a7a9b2);--rule:light-dark(#d9d8d2,#2c2e35);
+--red:light-dark(#d2241c,#ff5d4d);--signal:#c41f18;
+--l-web:light-dark(#d2241c,#ff5d4d);--l-ai:light-dark(#6a3bd2,#a88bff);--l-data:light-dark(#e9a600,#ffc53d);--l-play:light-dark(#0f8a5a,#3fd093);--l-work:light-dark(#0b63c9,#5aa9ff);--l-lang:light-dark(#131418,#f1f0eb);
+--display:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif;--body:"DM Sans",system-ui,"Segoe UI",sans-serif;--mono:"IBM Plex Mono",ui-monospace,Consolas,monospace}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font:16.5px/1.6 var(--body);overflow-x:clip;font-synthesis:none}
+a{color:inherit}
+p{margin:0}
+h1,h2,h3{margin:0;text-wrap:balance;line-height:1}
+h2{font:900 clamp(44px,6vw,76px)/.92 var(--display);text-transform:uppercase;letter-spacing:.005em}
+h3{font:700 21px/1.2 var(--body)}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:4px}
+.gut{padding-left:max(16px,5vw,env(safe-area-inset-left));padding-right:max(16px,5vw,env(safe-area-inset-right))}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(56px,7vw,104px)}
+.lede{color:var(--mute);max-width:62ch;font-size:17px}
+.kick{font:600 13px/1 var(--mono);text-transform:uppercase;letter-spacing:.12em;color:var(--mute)}
+.badge{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--c,var(--ink));color:#fff;font:700 17px/1 var(--body);flex:none}
+.badge.dk{color:#131418}
+/* nav: signage strip */
+nav{position:sticky;top:0;z-index:10;background:light-dark(#131418,#1c1d22);color:#f1f0eb;border-bottom:1px solid var(--rule);--paper:#f1f0eb}
+nav .wrap{display:flex;align-items:center;gap:14px;min-height:62px;flex-wrap:wrap}
+.mark{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 22px/1 var(--display);text-transform:uppercase;letter-spacing:.02em;min-height:44px}
+.mark .badge{--c:var(--signal);width:30px;height:30px;font-size:16px}
+.links{display:flex;gap:2px;margin-left:auto;align-items:center;overflow-x:auto;scrollbar-width:none}
+.links a,.tgl{color:var(--paper);text-decoration:none;padding:0 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:6px;font-weight:500;white-space:nowrap}
+.links a:hover{background:color-mix(in srgb,var(--paper) 14%,transparent)}
+.tgl{background:none;border:1.5px solid color-mix(in srgb,var(--paper) 35%,transparent);cursor:pointer;font:500 14px var(--body);gap:8px;margin-left:6px}
+.tgl svg{width:16px;height:16px}
+/* hero */
+.hero{padding-top:clamp(28px,4vw,56px);padding-bottom:clamp(40px,5vw,72px)}
+.top{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end;margin-top:14px}
+.hero h1{font:900 clamp(60px,9.2vw,132px)/.86 var(--display);text-transform:uppercase;letter-spacing:.005em}
+.hero h1 span{display:block;color:var(--red)}
+.sub{display:grid;gap:18px}
+.sub .say{font:700 clamp(21px,2.2vw,27px)/1.25 var(--body);text-wrap:balance}
+.sub .lede{margin-top:10px}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--ink);color:var(--ink);background:transparent;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.go{background:var(--signal);border-color:var(--signal);color:#fff}
+.btn svg{width:18px;height:18px;flex:none}
+.map{margin-top:clamp(26px,3vw,40px);background:var(--card);border:1px solid var(--rule);border-radius:18px;overflow:hidden}
+.mapbar{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;padding:14px 20px;border-bottom:1px solid var(--rule)}
+.mapbar .kick{margin-right:auto}
+.leg{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:500}
+.leg i{width:26px;height:8px;border-radius:4px;background:var(--c)}
+.mapsvg{overflow-x:auto;overscroll-behavior-x:contain}
+.mapsvg svg{display:block;width:100%;min-width:860px;height:auto}
+.swipe{display:none;padding:8px 20px 12px;font-size:13px;color:var(--mute)}
+.rt{fill:none;stroke-width:12;stroke-linecap:round;stroke-linejoin:round}
+.st{fill:var(--card);stroke:var(--ink);stroke-width:4}
+.lb{fill:var(--ink);font:600 15px var(--body)}
+.lbm{fill:var(--mute);font:500 12px var(--mono)}
+.bl{font:700 17px var(--body)}
+svg a:hover .lb,svg a:focus-visible .lb{fill:var(--red);text-decoration:underline}
+svg a:hover .st{stroke-width:6}
+@media(prefers-reduced-motion:no-preference){
+ .rt{stroke-dasharray:1;animation:draw 1.6s cubic-bezier(.6,0,.2,1) both}
+ .rt.d2{animation-delay:.25s}.rt.d3{animation-delay:.5s}.rt.d4{animation-delay:.75s}
+ @keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--rule)}
+.facts div{padding:14px 20px;display:grid;gap:2px}
+.facts div+div{border-left:1px solid var(--rule)}
+.facts dt{font-size:13px;color:var(--mute)}
+.facts dd{margin:0;font:800 24px/1.1 var(--display);text-transform:uppercase;letter-spacing:.02em}
+/* stations */
+.stations{background:var(--card);border-block:1px solid var(--rule)}
+.shead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 48px;align-items:end;margin-bottom:clamp(30px,4vw,52px)}
+.line{--c:var(--l-web)}
+.line+.line{margin-top:clamp(34px,4vw,56px)}
+.lhead{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding-bottom:14px}
+.lhead h3{font:800 clamp(28px,3vw,36px)/1 var(--display);text-transform:uppercase;letter-spacing:.02em}
+.lhead .kick{margin-left:auto}
+.stops{position:relative;display:grid}
+.stops::before{content:"";position:absolute;left:12px;top:8px;bottom:8px;width:10px;border-radius:5px;background:var(--c)}
+.stop{display:grid;grid-template-columns:34px minmax(0,1fr) minmax(0,300px);gap:8px 28px;padding:22px 0;border-top:1px solid var(--rule);position:relative}
+.stop:first-child{border-top:0}
+.dot{width:34px;height:34px;border-radius:50%;background:var(--card);border:5px solid var(--ink);position:relative;z-index:1;margin-top:2px}
+.dot.x{height:52px;border-radius:17px}
+.stop .main{display:grid;gap:10px;align-content:start;max-width:68ch}
+.stop .ttl{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline}
+.stop h3 a{text-decoration:none}
+.stop h3 a:hover{color:var(--red);text-decoration:underline}
+.yr{font:500 13px var(--mono);color:var(--mute)}
+.chg{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;color:var(--mute)}
+.chg .badge{width:22px;height:22px;font-size:13px}
+.stop ul{margin:0;padding-left:18px;color:var(--mute);display:grid;gap:4px}
+.stop ul li::marker{color:var(--c)}
+.side{display:grid;gap:14px;align-content:start}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font:500 13px var(--mono);padding:4px 10px;border-radius:999px;border:1.5px solid var(--rule);background:var(--paper)}
+.repo{display:inline-flex;align-items:center;gap:8px;min-height:44px;font:600 14px var(--mono);text-decoration:none;word-break:break-all}
+.repo svg{width:16px;height:16px;flex:none}
+.repo:hover{color:var(--red);text-decoration:underline}
+.branch{margin-top:clamp(34px,4vw,56px);display:grid;gap:14px;padding:22px;border:2px dashed var(--l-play);border-radius:16px}
+.branch .row{display:flex;flex-wrap:wrap;gap:8px}
+.branch a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:999px;background:var(--paper);border:1.5px solid var(--rule);text-decoration:none;font:500 14px var(--mono)}
+.branch a::before{content:"";width:12px;height:12px;border-radius:50%;border:3px solid var(--ink);background:var(--card)}
+.branch a:hover{border-color:var(--l-play)}
+/* departures board */
+.board{margin-top:clamp(26px,3vw,40px);background:#141519;color:#e9e8e2;border-radius:18px;overflow:hidden;border:1px solid #2c2e35}
+.bbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:16px 20px;border-bottom:1px solid #2c2e35}
+.bbar b{font:900 30px/1 var(--display);text-transform:uppercase;letter-spacing:.06em;color:#ffc53d}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{min-height:44px;padding:0 15px;border-radius:999px;border:1.5px solid #3a3c44;background:transparent;color:#e9e8e2;font:600 14px var(--body);cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.chip i{width:10px;height:10px;border-radius:50%;background:var(--c)}
+.chip[aria-pressed=true]{background:#e9e8e2;color:#141519;border-color:#e9e8e2}
+.chip:focus-visible{outline-color:#ffc53d}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:13px 20px;border-bottom:1px solid #26282e;vertical-align:top}
+th{font:600 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#8e9099}
+td:first-child{font:600 15.5px var(--mono);color:#ffc53d}
+td:last-child{color:#c9c9c2}
+tr:last-child td{border-bottom:0}
+.pill{display:inline-flex;align-items:center;gap:8px;font-size:14px;white-space:nowrap}
+.pill i{width:22px;height:8px;border-radius:4px;background:var(--c)}
+/* contact */
+.next{background:var(--signal);color:#fff}
+.next .kick{color:#ffd9d4}
+.next h2{font-size:clamp(52px,9vw,128px);margin-top:12px}
+.next .lede{color:#ffe7e3;margin-top:18px;font-size:18px}
+.next .cta{justify-content:flex-start;margin-top:28px}
+.next .btn{border-color:#fff;color:#fff}
+.next .btn.go{background:#fff;color:var(--signal);border-color:#fff}
+.next :focus-visible{outline-color:#fff}
+.nextgrid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:end}
+.ticket{border:2px solid #fff;border-radius:16px;padding:20px;display:grid;gap:10px;font:500 14px var(--mono)}
+.ticket div{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed rgba(255,255,255,.5);padding-bottom:8px;flex-wrap:wrap}
+.ticket div:last-child{border:0;padding:0}
+.ticket a{color:#fff;word-break:break-all}
+footer{padding-block:22px;font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between}
+@media(max-width:900px){
+ .top,.shead,.nextgrid{grid-template-columns:minmax(0,1fr)}
+ .stop{grid-template-columns:34px minmax(0,1fr)}
+ .side{grid-column:2}
+}
+@media(max-width:700px){.swipe{display:block}.links a.ext{display:none}}
+@media(max-width:600px){
+ body{font-size:16px}
+ nav .wrap{gap:4px}
+ .links a{padding:0 9px}
+ .tgl span{display:none}
+ .facts{grid-template-columns:minmax(0,1fr)}
+ .facts div+div{border-left:0;border-top:1px solid var(--rule)}
+ .stop{gap:8px 16px}
+ .lhead .kick{margin-left:0;width:100%}
+ thead{display:none}
+ tr{display:grid;gap:4px;padding:14px 18px;border-bottom:1px solid #26282e}
+ tr:last-child{border-bottom:0}
+ td{padding:0;border:0}
+ .btn{flex:1 1 auto;justify-content:center}
+}
+</style>
+</head>
+<body>
+<nav aria-label="Main" class="gut">
+  <div class="wrap">
+    <a class="mark" href="#top"><span class="badge" aria-hidden="true">V</span>Vishal Kumar</a>
+    <div class="links">
+      <a href="#stations">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+      <a class="ext" href="https://github.com/epicvishal">GitHub</a><a class="ext" href="https://www.linkedin.com/in/vishal-chaudhary--/">LinkedIn</a>
+      <button class="tgl" id="tgl" type="button" aria-label="Switch colour theme"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg><span id="tgll">Theme</span></button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero gut" id="top">
+  <div class="wrap">
+    <p class="kick">Applied AI · LLM engineer · Software Engineer at Opkey</p>
+    <div class="top">
+    <h1>Vishal <span>Kumar</span></h1>
+    <div class="sub">
+      <div>
+        <p class="say">Applied AI and LLM engineer.</p>
+        <p class="lede">At Opkey I build production LLM agents, RAG chatbots and release-intelligence tools for Oracle Fusion and Workday, plus the scraping pipelines that keep them current. On the side: FastAPI backends, local LLMs with Ollama and LangChain, and TypeScript browser extensions.</p>
+      </div>
+      <div class="cta">
+        <a class="btn go" href="#stations">View projects <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 3v12M4 10l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="btn" href="https://github.com/epicvishal"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M6 5 2 9l4 4M12 5l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>github.com/epicvishal</a>
+      </div>
+    </div>
+    </div>
+
+    <figure class="map" style="margin-inline:0;margin-bottom:0">
+      <figcaption class="mapbar">
+        <span class="kick">Route map · 14 projects · 5 lines</span>
+        <span class="leg" style="--c:var(--l-work)"><i></i>Opkey · production AI</span>
+        <span class="leg" style="--c:var(--l-web)"><i></i>Web &amp; backend</span>
+        <span class="leg" style="--c:var(--l-ai)"><i></i>AI</span>
+        <span class="leg" style="--c:var(--l-data)"><i></i>Data</span>
+        <span class="leg" style="--c:var(--l-play)"><i></i>Python games</span>
+      </figcaption>
+      <div class="mapsvg" tabindex="0" role="region" aria-label="Route map of projects">
+      <svg viewBox="0 0 1200 500" role="img" aria-labelledby="mapt">
+        <title id="mapt">Transit map: Opkey line with ORA Pro, ORA Lite, ORA Scraper, AIRM, PMO Agent and ERP Agent; Web and backend line with Product review scraper, Site Data Editor and Local LLM chat app; AI line with Local LLM chat app and LangChain experiments; Data line with Coffee shop sales, Business Insights 360 and Goodcabs; Python games line with Snake and Alien Invasion.</title>
+        <path class="rt" pathLength="1" style="stroke:var(--l-work)" d="M60 90H1140"/>
+        <g aria-hidden="true">
+          <circle cx="60" cy="90" r="19" style="fill:var(--l-work)"/><text class="bl" x="60" y="96" text-anchor="middle" fill="#fff">O</text>
+          <circle cx="1140" cy="90" r="19" style="fill:var(--l-work)"/><text class="bl" x="1140" y="96" text-anchor="middle" fill="#fff">O</text>
+        </g>
+        <a href="#p-orapro"><circle class="st" cx="210" cy="90" r="11"/><text class="lb" x="210" y="64" text-anchor="middle">ORA Pro</text><text class="lbm" x="210" y="124" text-anchor="middle">One-click enablement</text></a>
+        <a href="#p-oralite"><circle class="st" cx="380" cy="90" r="11"/><text class="lb" x="380" y="64" text-anchor="middle">ORA Lite</text><text class="lbm" x="380" y="124" text-anchor="middle">Release intelligence</text></a>
+        <a href="#p-scraper"><circle class="st" cx="550" cy="90" r="11"/><text class="lb" x="550" y="64" text-anchor="middle">ORA Scraper</text><text class="lbm" x="550" y="124" text-anchor="middle">Ingestion pipeline</text></a>
+        <a href="#p-airm"><circle class="st" cx="720" cy="90" r="11"/><text class="lb" x="720" y="64" text-anchor="middle">AIRM</text><text class="lbm" x="720" y="124" text-anchor="middle">Planner–executor</text></a>
+        <a href="#p-pmo"><circle class="st" cx="890" cy="90" r="11"/><text class="lb" x="890" y="64" text-anchor="middle">PMO Agent</text><text class="lbm" x="890" y="124" text-anchor="middle">Ticket Q&amp;A</text></a>
+        <a href="#p-erp"><circle class="st" cx="1050" cy="90" r="11"/><text class="lb" x="1050" y="64" text-anchor="middle">ERP Agent</text><text class="lbm" x="1050" y="124" text-anchor="middle">Oracle · Workday</text></a>
+        <g transform="translate(0 110)">
+        <path class="rt" pathLength="1" style="stroke:var(--l-web)" d="M60 100H500L590 190H1140"/>
+        <path class="rt d2" pathLength="1" style="stroke:var(--l-ai)" d="M545 330H630L760 200L860 100H1140"/>
+        <path class="rt d3" pathLength="1" style="stroke:var(--l-data)" d="M60 250H360L430 320H460"/>
+        <path class="rt d4" pathLength="1" style="stroke:var(--l-play)" d="M860 300H1140"/>
+        <!-- line badges -->
+        <g aria-hidden="true">
+          <circle cx="60" cy="100" r="19" style="fill:var(--l-web)"/><text class="bl" x="60" y="106" text-anchor="middle" fill="#fff">W</text>
+          <circle cx="1140" cy="190" r="19" style="fill:var(--l-web)"/><text class="bl" x="1140" y="197" text-anchor="middle" fill="#fff">W</text>
+          <circle cx="545" cy="330" r="19" style="fill:var(--l-ai)"/><text class="bl" x="545" y="337" text-anchor="middle" fill="#fff">A</text>
+          <circle cx="1140" cy="100" r="19" style="fill:var(--l-ai)"/><text class="bl" x="1140" y="106" text-anchor="middle" fill="#fff">A</text>
+          <circle cx="60" cy="250" r="19" style="fill:var(--l-data)"/><text class="bl" x="60" y="257" text-anchor="middle" fill="#131418">D</text>
+          <circle cx="860" cy="300" r="19" style="fill:var(--l-play)"/><text class="bl" x="860" y="307" text-anchor="middle" fill="#fff">P</text>
+        </g>
+        <!-- stations -->
+        <a href="#p-review"><circle class="st" cx="220" cy="100" r="11"/><text class="lb" x="220" y="74" text-anchor="middle">Product review scraper</text><text class="lbm" x="220" y="134" text-anchor="middle">Flask · 2023</text></a>
+        <a href="#p-sde"><circle class="st" cx="400" cy="100" r="11"/><text class="lb" x="400" y="74" text-anchor="middle">Site Data Editor</text><text class="lbm" x="400" y="134" text-anchor="middle">TypeScript · 2026</text></a>
+        <a href="#p-chat"><rect class="st" x="746" y="176" width="28" height="38" rx="14"/><text class="lb" x="790" y="240">Local LLM chat app</text><text class="lbm" x="790" y="258">FastAPI · Ollama · change here</text></a>
+        <a href="#p-lc"><circle class="st" cx="1000" cy="100" r="11"/><text class="lb" x="1000" y="74" text-anchor="middle">LangChain experiments</text><text class="lbm" x="1000" y="134" text-anchor="middle">Python · 2025</text></a>
+        <a href="#p-coffee"><circle class="st" cx="150" cy="250" r="11"/><text class="lb" x="150" y="290" text-anchor="middle">Coffee shop sales</text><text class="lbm" x="150" y="308" text-anchor="middle">Excel · 2025</text></a>
+        <a href="#p-bi"><circle class="st" cx="290" cy="250" r="11"/><text class="lb" x="290" y="222" text-anchor="middle">Business Insights 360</text></a>
+        <a href="#p-goodcabs"><circle class="st" cx="440" cy="320" r="11"/><text class="lb" x="440" y="360" text-anchor="middle">Goodcabs analysis</text><text class="lbm" x="440" y="378" text-anchor="middle">Power BI · SQL</text></a>
+        <a href="#p-games"><circle class="st" cx="960" cy="300" r="11"/><text class="lb" x="960" y="336" text-anchor="middle">Snake</text></a>
+        <a href="#p-games"><circle class="st" cx="1070" cy="300" r="11"/><text class="lb" x="1070" y="336" text-anchor="middle">Alien Invasion</text></a>
+        </g>
+      </svg>
+      </div>
+      <p class="swipe">Swipe the map sideways to see every line.</p>
+      <dl class="facts" style="margin:0">
+        <div><dt>Now</dt><dd>Software engineer, Opkey</dd></div>
+        <div><dt>Focus</dt><dd>LLM agents, RAG</dd></div>
+        <div><dt>Public repositories</dt><dd>28 on GitHub</dd></div>
+      </dl>
+    </figure>
+  </div>
+</header>
+
+<section class="stations band gut" id="stations">
+  <div class="wrap">
+    <div class="shead">
+      <h2>All stations</h2>
+      <p class="lede">Production AI work at Opkey, then selected projects from my GitHub, grouped by line. GitHub station names open their repository.</p>
+    </div>
+    <div id="lines"></div>
+    <div class="branch">
+      <p class="kick" style="color:var(--ink)">Branch line · front-end practice</p>
+      <div class="row">
+        <a href="https://github.com/epicvishal/Myntra-website-clone">Myntra-website-clone</a>
+        <a href="https://github.com/epicvishal/Todo-web-application">Todo-web-application</a>
+        <a href="https://github.com/epicvishal/Cricket-Game">Cricket-Game</a>
+        <a href="https://github.com/epicvishal/New-calculator">New-calculator</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band gut" id="skills">
+  <div class="wrap">
+    <div class="shead" style="margin-bottom:0">
+      <h2>Departures</h2>
+      <p class="lede">Skills and where they run: in production at Opkey or in a public repository.</p>
+    </div>
+    <div class="board">
+      <div class="bbar">
+        <b>Skills board</b>
+        <div class="chips" role="group" aria-label="Filter skills by line">
+          <button class="chip" data-f="all" aria-pressed="true">All</button>
+          <button class="chip" data-f="lang" style="--c:#e9e8e2"><i></i>Languages</button>
+          <button class="chip" data-f="web" style="--c:#ff5d4d"><i></i>Backend and web</button>
+          <button class="chip" data-f="ai" style="--c:#a88bff"><i></i>AI</button>
+          <button class="chip" data-f="data" style="--c:#ffc53d"><i></i>Data</button>
+        </div>
+      </div>
+      <table><thead><tr><th scope="col">Skill</th><th scope="col">Line</th><th scope="col">Used in</th></tr></thead><tbody id="sk"></tbody></table>
+    </div>
+  </div>
+</section>
+
+<section class="next band gut" id="contact">
+  <div class="wrap nextgrid">
+    <div>
+      <p class="kick">Next stop</p>
+      <h2>Your project.</h2>
+      <p class="lede">I'm looking for Applied AI and LLM engineering roles. Message me on LinkedIn, or email vishalcr9028@gmail.com.</p>
+      <div class="cta">
+        <a class="btn go" href="https://www.linkedin.com/in/vishal-chaudhary--/">Message me on LinkedIn</a>
+        <a class="btn" href="https://github.com/epicvishal">Open my GitHub</a>
+      </div>
+    </div>
+    <div class="ticket" aria-label="Contact details">
+      <div><span>Email</span><span>vishalcr9028@gmail.com</span></div>
+      <div><span>GitHub</span><a href="https://github.com/epicvishal">github.com/epicvishal</a></div>
+      <div><span>LinkedIn</span><a href="https://www.linkedin.com/in/vishal-chaudhary--/">in/vishal-chaudhary--</a></div>
+      <div><span>Lines</span><span>Opkey · Web · AI · Data · Games</span></div>
+    </div>
+  </div>
+</section>
+
+<footer class="gut"><div class="wrap"><span>© 2026 Vishal Kumar</span><span><a href="https://github.com/epicvishal">github.com/epicvishal</a> · <a href="https://www.linkedin.com/in/vishal-chaudhary--/">LinkedIn</a></span></div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const gh='https://github.com/epicvishal/';
+const icon='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 2h5v5M14 2 7.5 8.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const P={
+ orapro:{t:"ORA Pro",s:"Oracle Fusion · Workday",d:"Shows what each quarterly release means for one customer’s own environment, then enables it in one click.",b:["Maps every feature to the live environment: enabled, auto-enabled, ready now, or blocked by setup dependencies","One-click and bulk enablement of profile options, FSM tasks, ESS jobs and opt-ins in the Oracle instance","Runs test scenarios for impacted processes such as Order to Cash","LLM chatbot grounded in environment data answers enablement questions"],k:["LLM chatbot","Oracle Fusion","Workday","AI-assisted dev"]},
+ oralite:{t:"ORA Lite",s:"Release intelligence · live",u:"https://ora.us.opkeyone.com/ora_agent/",ul:"ora.us.opkeyone.com",d:"Oracle and Workday release notes turned into KPIs, drill-downs and an AI impact analyst, instead of long documents.",b:["Release notes for ERP, HCM and SCM converted into structured JSON","Per-release dashboard: auto-enabled vs setup required, severity, impact scale, module drill-downs","4,200+ feature changes (26A–27A) and 8,500+ maintenance fixes across 170 product areas","“Ask Wilfred” chatbot answers questions about each release"],k:["Python","Scraping","Structured JSON","LLM chatbot"]},
+ scraper:{t:"ORA Scraper",s:"Internal tool",d:"Keeps ORA Lite and ORA Pro current without anyone touching them.",b:["Scheduled pipelines poll Oracle and Workday for new releases and maintenance packs","Diffs new vs dropped features and fixes, then patches the foundation JSON","Self-healing re-scrapes of revised documents and an automatic release checker"],k:["Python","Web scraping","ETL","Scheduling"]},
+ airm:{t:"AIRM",s:"Planner–executor agent · 2025",d:"Turns a goal like “send an email to manager X” into a graph of steps you can review, then runs them.",b:["LLM planner builds an n8n-style node graph the user can view","Executor runs each node with LLM tool calls","Ran on open-weight Qwen: 72B, then Qwen3-8B"],k:["Agents","Tool calling","Qwen"]},
+ pmo:{t:"PMO Agent",s:"QLM ticket system",d:"Ask the QLM (Jira-like) ticket system questions in plain English.",b:["Open tickets, bugs per user, in-progress and at-risk stories","Auto-generates diagrams from ticket data"],k:["AI agent","LLM"]},
+ erp:{t:"ERP Agent",s:"Oracle · Workday",d:"Web-search-grounded how-to and troubleshooting assistant for ERP users.",b:["Answers questions like “Why is my purchase order stuck in approval in Workday?”","Covers reports, roles, suppliers, invoices, payroll, onboarding and approval workflows"],k:["AI agent","Web search","LLM"]},
+ sde:{r:"Extension",t:"Site Data Editor",s:"TypeScript · 2026",d:"A Manifest V3 browser extension for Chrome and Edge that lets you inspect and edit a site's data from one popup.",b:["View, add, edit and delete cookies, local storage and session storage","Add custom request headers per domain with declarativeNetRequest","Lists the page's fetch and XHR calls, failed ones first, and copies any call as cURL"],k:["TypeScript","WXT","Manifest V3","Chrome APIs"]},
+ chat:{r:"ollama",t:"Local LLM chat app",s:"Python · 2025",d:"A self-hosted chat web app that talks to local models through Ollama, with user accounts.",b:["FastAPI backend with WebSocket streaming chat","JWT login with bcrypt password hashing and SQLAlchemy user models","Redis for session state, plus a dashboard page"],k:["FastAPI","WebSockets","Redis","JWT","Ollama"],x:["ai","A","Change here for the AI line"]},
+ review:{r:"review_sc_hindi",t:"Product review scraper",s:"Python · 2023",d:"A Flask web app that searches an e-commerce site and scrapes product reviews into a clean table.",b:["Scraping with requests and BeautifulSoup","Stores results in MongoDB","Configured for AWS Elastic Beanstalk with gunicorn"],k:["Flask","BeautifulSoup","MongoDB","AWS EB"]},
+ lc:{r:"lang_chain_learining",t:"LangChain experiments",s:"Python · 2025",d:"Prompt-template chains that summarise text and pull out facts, run against both OpenAI and local Ollama models.",b:["Same chain switches between ChatOpenAI and ChatOllama","Managed with uv and pyproject.toml"],k:["LangChain","OpenAI","Ollama","uv"]},
+ coffee:{r:"coffee-shop-sales-analysis",t:"Coffee shop sales analysis",s:"Excel · 2025",d:"Sales trends, peak hours, store performance and top products from a year of coffee-shop orders.",b:["Revenue patterns and order values by store and hour","Findings aimed at inventory and staffing decisions"],k:["Excel","Pivot tables","Dashboards"]},
+ goodcabs:{r:"RPC-13",t:"Goodcabs mobility analysis",s:"Power BI · SQL · 2024",d:"Resume Project Challenge 13: operations insights for a cab company in India's tier-2 cities.",b:["Trips, passenger targets and ratings modelled across cities and months","Ad-hoc business questions answered in SQL","Power BI report for the Chief of Operations"],k:["Power BI","SQL","Data modelling"]},
+ bi:{r:"Business-Insights-360-Dashboard-for-Finance-Sales-Marketing-and-Supply-Chain",t:"Business Insights 360",s:"Power BI · 2024",d:"A multi-view Power BI dashboard for a hardware company covering finance, sales, marketing and supply chain.",b:["P&L, customer performance and forecast-accuracy views","Built following the Codebasics Power BI course"],k:["Power BI","DAX","Excel"]},
+ games:{r:"SimpleSnakeChallenge",t:"Snake and Alien Invasion",s:"Python · 2024",d:"Two arcade games in pygame with score tracking, collision handling and smooth controls.",b:["Snake: growing body, wall and self collisions","Alien Invasion: fleets, bullets and levels"],k:["Python","pygame"],more:"Alien-invasion-game"}
+};
+const L=[
+ {c:"work",l:"O",n:"Opkey line · production AI",s:["orapro","oralite","scraper","airm","pmo","erp"],note:'<p class="lede" style="padding:0 0 18px 48px">Also on this line: a Questionnaire Agent that answers compliance and security questionnaires, a RAG chatbot over product docs, and self-hosted LLMs on a Mac Studio behind a Python API and Nginx proxy.</p>'},
+ {c:"web",l:"W",n:"Web & backend line",s:["sde","chat","review"]},
+ {c:"ai",l:"A",n:"AI line",s:["lc"],note:'<p class="chg" style="padding:0 0 18px 48px"><span class="badge" style="--c:var(--l-web)">W</span>Interchange: the <a href="#p-chat">Local LLM chat app</a> also serves this line.</p>'},
+ {c:"data",l:"D",n:"Data line",s:["coffee","goodcabs","bi"],dk:1},
+ {c:"play",l:"P",n:"Python games line",s:["games"]}
+];
+const stop=(id,p)=>`<article class="stop" id="p-${id}"><span class="dot${p.x?' x':''}" aria-hidden="true"></span><div class="main"><div class="ttl"><h3>${p.r||p.u?`<a href="${p.r?gh+p.r:p.u}">${esc(p.t)}</a>`:esc(p.t)}</h3><span class="yr">${esc(p.s)}</span></div>${p.x?`<span class="chg"><span class="badge" style="--c:var(--l-${p.x[0]})">${p.x[1]}</span>${esc(p.x[2])}</span>`:''}<p>${esc(p.d)}</p><ul>${p.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><div class="side"><div class="tags">${p.k.map(x=>`<span>${esc(x)}</span>`).join('')}</div><div>${p.r?`<a class="repo" href="${gh+p.r}">${icon}${esc(p.r)}</a>`:p.u?`<a class="repo" href="${p.u}">${icon}${esc(p.ul)}</a>`:''}${p.more?`<br><a class="repo" href="${gh+p.more}">${icon}${esc(p.more)}</a>`:''}</div></div></article>`;
+document.getElementById('lines').innerHTML=L.map(g=>`<div class="line" style="--c:var(--l-${g.c})"><div class="lhead"><span class="badge${g.dk?' dk':''}" aria-hidden="true">${g.l}</span><h3>${esc(g.n)}</h3><span class="kick">${g.s.length} ${g.s.length>1?'stations':'station'}</span></div>${g.note||''}<div class="stops">${g.s.map(id=>stop(id,P[id])).join('')}</div></div>`).join('');
+const C={lang:["#e9e8e2","Languages"],web:["#ff5d4d","Backend and web"],ai:["#a88bff","AI"],data:["#ffc53d","Data"]};
+const skills=[
+ ["Python","lang","Opkey agents and pipelines, chat app, scraper, games"],
+ ["LLM agents, tool calling","ai","AIRM, PMO Agent, ERP Agent"],
+ ["Grounded chatbots (RAG)","ai","ORA Lite, ORA Pro, docs chatbot"],
+ ["Context and harness engineering","ai","Opkey agents and chatbots"],
+ ["Langfuse","ai","LLM tracing and observability"],
+ ["MCP","ai","Agent tool integrations"],
+ ["Qdrant","ai","Vector store for RAG"],
+ ["TypeScript","lang","Site Data Editor extension"],
+ ["JavaScript, HTML, CSS","lang","Todo app, Myntra clone, calculators"],
+ ["SQL","lang","Goodcabs ad-hoc analysis"],
+ ["FastAPI","web","Local LLM chat app"],
+ ["Flask","web","Product review scraper"],
+ ["WebSockets, Redis","web","Streaming chat"],
+ ["JWT auth, SQLAlchemy","web","User accounts in the chat app"],
+ ["Browser extensions (MV3)","web","Site Data Editor"],
+ ["Web scraping, ETL","web","ORA Scraper pipelines, BeautifulSoup scrapers"],
+ ["Nginx, Docker","web","Self-hosted LLM API"],
+ ["Ollama, LM Studio, Qwen","ai","AIRM, self-hosted LLM server, chat app"],
+ ["LangChain","ai","Prompt-template chains"],
+ ["Power BI, DAX","data","Business Insights 360, Goodcabs"],
+ ["Excel analytics","data","Coffee shop, sales and finance reports"],
+ ["MongoDB","data","Review scraper storage"]
+];
+const sk=document.getElementById('sk');
+const draw=f=>{sk.innerHTML=skills.filter(s=>f==='all'||s[1]===f).map(s=>`<tr><td>${esc(s[0])}</td><td><span class="pill" style="--c:${C[s[1]][0]}"><i></i>${esc(C[s[1]][1])}</span></td><td>${esc(s[2])}</td></tr>`).join('')};
+const chips=[...document.querySelectorAll('.chip')];
+const set=f=>{chips.forEach(c=>c.setAttribute('aria-pressed',String(c.dataset.f===f)));draw(f);try{localStorage.setItem('vc-skill-line',f)}catch(e){}};
+chips.forEach(c=>c.addEventListener('click',()=>set(c.dataset.f)));
+let start='all';try{start=localStorage.getItem('vc-skill-line')||'all'}catch(e){}
+set(chips.some(c=>c.dataset.f===start)?start:'all');
+/* theme toggle: auto -> light -> dark */
+const root=document.documentElement,lab=document.getElementById('tgll'),order=['auto','light','dark'];
+const applyT=t=>{if(t==='auto')root.removeAttribute('data-theme');else root.setAttribute('data-theme',t);lab.textContent=t==='auto'?'Auto':t==='light'?'Light':'Dark';try{localStorage.setItem('vc-theme',t)}catch(e){}};
+let th='auto';try{th=localStorage.getItem('vc-theme')||'auto'}catch(e){}
+applyT(order.includes(th)?th:'auto');
+document.getElementById('tgl').addEventListener('click',()=>{th=order[(order.indexOf(th)+1)%3];applyT(th)});
+}
+</script>
+</body>
+</html>
